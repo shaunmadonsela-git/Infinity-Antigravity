@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elevate Strength | Semi-Private Strength Coaching & Movement Assessments</title>
+  
+  <!-- SEO META TAGS: Update these to change search engine descriptions -->
+  <meta name="description" content="Scientific, semi-private strength coaching and 1-on-1 movement assessments designed for busy professionals. Rebuild strength, correct posture, and optimize your movement.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- LINKED STYLESHEET: Controls the layout and design -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- BRAND LOGO: Update brand name text here -->
+      <a href="#" class="logo" id="logo-brand" aria-label="Elevate Strength Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="6" y1="12" x2="18" y2="12"></line>
+          <line x1="6" y1="8" x2="6" y2="16"></line>
+          <line x1="18" y1="8" x2="18" y2="16"></line>
+          <path d="M3 10V14"></path>
+          <path d="M21 10V14"></path>
+        </svg>
+        <span>Elevate<span class="logo-accent">Strength</span></span>
+      </a>
+
+      <!-- DESKTOP NAVIGATION: Visible on screens wider than 767px -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#services" class="nav-link" id="nav-link-services">Services</a>
+        <a href="#process" class="nav-link" id="nav-link-process">Our Process</a>
+        <a href="#booking" class="nav-link" id="nav-link-booking">Book a Session</a>
+      </nav>
+
+      <!-- DESKTOP CTA BUTTON -->
+      <div class="nav-cta">
+        <a href="#booking" class="btn btn-primary" id="nav-btn-cta">Get Started</a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON: Toggled via JavaScript -->
+      <button class="menu-toggle" id="menu-mobile-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open primary menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER: Controlled by script.js -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="#services" class="mobile-nav-link" id="mob-link-services">Services</a>
+    <a href="#process" class="mobile-nav-link" id="mob-link-process">Our Process</a>
+    <a href="#booking" class="mobile-nav-link" id="mob-link-booking">Book a Session</a>
+    <a href="#booking" class="btn btn-primary mobile-nav-cta" id="mob-btn-cta">Get Started</a>
+  </nav>
+  
+  <!-- Backdrop overlay for mobile menu drawer -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main id="main-content">
+
+    <!-- HERO SECTION: Clear Value Proposition -->
+    <section class="hero section-padding" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <!-- Text Badge -->
+          <span class="badge" id="hero-badge">Expert Coaching</span>
+          <!-- MAIN HEADLINE: Edit title below -->
+          <h1 class="hero-title" id="hero-main-title">
+            Build Unbreakable Strength. <br>Designed for Your Schedule.
+          </h1>
+          <!-- HERO DESCRIPTION: Edit description below -->
+          <p class="hero-description" id="hero-desc-text">
+            Scientific, semi-private strength training and 1-on-1 movement assessments tailored to busy professionals. Rebuild joint mobility, correct muscular imbalances, and build lasting physical capacity.
+          </p>
+          <!-- HERO CTAS: Primary and secondary actions -->
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary" id="hero-cta-primary">Schedule Consultation</a>
+            <a href="#services" class="btn btn-secondary" id="hero-cta-secondary">View Programs</a>
+          </div>
+        </div>
+
+        <!-- HERO VISUAL: Clean, CSS-stylized statistics dashboard -->
+        <div class="hero-visual" aria-label="Key highlights dashboard">
+          <div class="hero-visual-card" id="hero-stats-card">
+            <div class="hero-visual-stat">
+              <div class="hero-stat-value" id="stat-ratio">4:1</div>
+              <div class="hero-stat-label">Maximum Client-to-Coach Ratio</div>
+            </div>
+            <div class="hero-visual-stat">
+              <div class="hero-stat-value" id="stat-sessions">12,000+</div>
+              <div class="hero-stat-label">Coaching Sessions Completed</div>
+            </div>
+            <div class="hero-visual-stat">
+              <div class="hero-stat-value" id="stat-satisfaction">100%</div>
+              <div class="hero-stat-label">Science-Backed Programming</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION: Classes & Consultations -->
+    <section class="services-section section-padding" id="services">
+      <div class="container">
+        <div class="text-center">
+          <span class="badge" id="services-badge">Our Programs</span>
+          <h2 class="section-title" id="services-title">Services & Consultations</h2>
+          <p class="section-subtitle" id="services-subtitle">
+            Grounded, high-touch coaching. Choose the format that fits your lifestyle.
+          </p>
+        </div>
+
+        <!-- SERVICES GRID: Two main service offerings -->
+        <div class="services-grid" id="services-grid-list">
+          
+          <!-- SERVICE CARD 1: Semi-Private Strength Coaching -->
+          <article class="service-card service-popular" id="service-card-coaching">
+            <span class="service-popular-badge">Most Popular</span>
+            <div class="service-icon" aria-hidden="true">
+              <!-- SVG Icon: Barbell -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 12h12M4 8v8M20 8v8M2 10v4M22 10v4"></path>
+              </svg>
+            </div>
+            <!-- Edit service details below -->
+            <h3 class="service-card-title">Semi-Private Strength</h3>
+            <p class="service-card-description">
+              Custom programming in a small group environment. Maximize your results under strict coach supervision.
+            </p>
+            <div class="service-price">
+              $45 <span class="service-price-sub">/ session</span>
+            </div>
+            <ul class="service-features" aria-label="Semi-Private Strength Features">
+              <li>Individualized program cycle</li>
+              <li>Maximum 4 clients per coach</li>
+              <li>Form correction & safety emphasis</li>
+              <li>Monthly movement assessments</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary" id="btn-book-coaching" aria-label="Book Semi-Private Strength Coaching">Book Session</a>
+          </article>
+
+          <!-- SERVICE CARD 2: 1-on-1 Movement Assessment -->
+          <article class="service-card" id="service-card-assessment">
+            <div class="service-icon" aria-hidden="true">
+              <!-- SVG Icon: Clipboard Check -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                <path d="m9 14 2 2 4-4"></path>
+              </svg>
+            </div>
+            <!-- Edit assessment details below -->
+            <h3 class="service-card-title">1-on-1 Assessment</h3>
+            <p class="service-card-description">
+              A deep-dive assessment to diagnose mobility limitations, joint constraints, and establish your lifting baseline.
+            </p>
+            <div class="service-price">
+              $95 <span class="service-price-sub">/ assessment</span>
+            </div>
+            <ul class="service-features" aria-label="1-on-1 Assessment Features">
+              <li>60-minute movement analysis</li>
+              <li>Joint range-of-motion profile</li>
+              <li>Personalized corrective roadmap</li>
+              <li>Digital training guide included</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline" id="btn-book-assessment" aria-label="Book 1-on-1 Movement Assessment">Book Assessment</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- THE PROCESS SECTION: Simple step-by-step path -->
+    <section class="process-section section-padding" id="process">
+      <div class="container">
+        <div class="text-center">
+          <span class="badge" id="process-badge">Methodology</span>
+          <h2 class="section-title" id="process-title">Our 3-Step Process</h2>
+          <p class="section-subtitle" id="process-subtitle">
+            How we take you from desk-bound discomfort to pain-free, robust strength.
+          </p>
+        </div>
+
+        <!-- PROCESS STEPS -->
+        <div class="process-steps" id="process-steps-list">
+          
+          <!-- STEP 1 -->
+          <div class="process-step" id="process-step-1">
+            <div class="process-step-num" aria-hidden="true">1</div>
+            <h3 class="process-step-title">Book Assessment</h3>
+            <p class="process-step-desc">
+              Schedule your initial 1-on-1 movement screen to analyze imbalances and set clean baseline benchmarks.
+            </p>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="process-step" id="process-step-2">
+            <div class="process-step-num" aria-hidden="true">2</div>
+            <h3 class="process-step-title">Get Your Blueprint</h3>
+            <p class="process-step-desc">
+              Receive a customized training program tailored specifically to your body's structural range and daily stress.
+            </p>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="process-step" id="process-step-3">
+            <div class="process-step-num" aria-hidden="true">3</div>
+            <h3 class="process-step-title">Train & Progress</h3>
+            <p class="process-step-desc">
+              Attend semi-private coaching sessions, track weekly loads, and watch your posture, stamina, and strength level up.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING CTA SECTION: External Scheduling Redirection -->
+    <section class="booking-section section-padding" id="booking">
+      <div class="container">
+        <div class="booking-box" id="booking-cta-box">
+          <span class="badge" id="booking-badge">Schedule Today</span>
+          <!-- Headline dynamically changes if user clicks a specific service card! -->
+          <h2 class="booking-title" id="booking-headline">Let's Build Your Plan</h2>
+          <p class="booking-text" id="booking-text-description">
+            Choose your path. Re-direct directly to our secure Calendly scheduler to lock in a session time.
+          </p>
+          
+          <!-- REDIRECTION ACTIONS -->
+          <div class="booking-options" id="booking-buttons">
+            <!-- External anchor button pointing to scheduling service (Calendly placeholders) -->
+            <a href="https://calendly.com/placeholder-elevate/consultation" class="btn btn-primary" id="btn-external-schedule" target="_blank" rel="noopener noreferrer">
+              Schedule Consultation
+            </a>
+            <a href="mailto:coaching@elevatestrength.com" class="btn btn-secondary" id="btn-email-coaching">
+              Email a Coach
+            </a>
+          </div>
+
+          <!-- Disclaimer regarding redirect behavior -->
+          <p class="booking-disclaimer" id="booking-terms-disclaimer">
+            *Redirection opens a calendar portal in a new window. No payment required upfront for assessments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER & STATIC PRIVACY POLICY
+       ========================================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-content">
+      
+      <!-- Footer Brand Info -->
+      <div class="footer-branding" id="footer-branding-info">
+        <a href="#" class="footer-logo" aria-label="Elevate Strength Home">
+          Elevate<span class="footer-logo-accent">Strength</span>
+        </a>
+        <p class="footer-desc">
+          Professional semi-private strength training designed to fit the lives of busy local professionals. High-contrast, accessibility-first wellness.
+        </p>
+      </div>
+
+      <!-- Footer Quick Navigation links -->
+      <nav class="footer-nav" id="footer-quick-links" aria-label="Footer Navigation">
+        <a href="#services" class="footer-nav-link">Programs</a>
+        <a href="#process" class="footer-nav-link">Our Process</a>
+        <a href="#booking" class="footer-nav-link">Book Now</a>
+      </nav>
+
+      <!-- Copyright, Contact, and Modal Trigger -->
+      <div class="footer-copy" id="footer-meta-info">
+        <span>&copy; 2026 Elevate Strength LLC. All rights reserved.</span>
+        <span>
+          <a href="mailto:info@elevatestrength.com" class="footer-nav-link">info@elevatestrength.com</a>
+          &nbsp;|&nbsp;
+          <!-- Accessible JS Modal Trigger for Privacy Policy Placeholder -->
+          <a href="#" class="footer-nav-link js-modal-trigger" id="privacy-policy-link" role="button" aria-haspopup="dialog" aria-controls="modal-privacy">Privacy Policy</a>
+        </span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       PRIVACY POLICY MODAL CONTAINER
+       ========================================== -->
+  <div class="modal-overlay" id="modal-privacy" aria-hidden="true" role="dialog" aria-labelledby="modal-privacy-title">
+    <div class="modal-box">
+      
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-privacy-title">Privacy Policy</h3>
+        <button class="modal-close" aria-label="Close Privacy Modal">&times;</button>
+      </div>
+
+      <div class="modal-body" id="modal-privacy-body">
+        <p><strong>Last Updated: June 23, 2026</strong></p>
+        <p>
+          At Elevate Strength, your privacy is extremely important to us. This privacy policy outline describes the types of personal information that is collected and received by our site and how it is utilized.
+        </p>
+        
+        <h4>1. Information Collection</h4>
+        <p>
+          This website serves as a informational landing page. We do not host private user data, cookies trackers, or user accounts directly on our servers. All scheduling booking integrations are completed externally via standard secure redirect anchors to third-party scheduling tools (e.g. Calendly). Please consult their respective privacy declarations when booking.
+        </p>
+
+        <h4>2. Form Inputs & Correspondence</h4>
+        <p>
+          If you send us an email directly, your email address and message contents are utilized solely to respond to your specific questions and coaching session bookings. We will never sell, lease, or distribute your email coordinates to third parties.
+        </p>
+
+        <h4>3. External Links</h4>
+        <p>
+          Our site contains external reference anchors. Elevate Strength LLC is not responsible for the privacy structures or practices of third-party platforms.
+        </p>
+
+        <h4>4. Contact Inquiries</h4>
+        <p>
+          If you require any clarification regarding our privacy guidelines, please contact us directly at: <strong>info@elevatestrength.com</strong>.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LINKED SCRIPT: Handles UI interactions -->
+  <script src="script.js"></script>
+</body>
+</html>
